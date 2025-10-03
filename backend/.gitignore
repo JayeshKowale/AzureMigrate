@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.db
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+logs/
+*.out
+
+# Reports folder (optional: if you don't want to push generated PDFs)
+reports/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
